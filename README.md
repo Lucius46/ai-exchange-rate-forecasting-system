@@ -1,4 +1,28 @@
-# AI Exchange Rate forecasting system
+<p align="center">
+  <img src="docs/images/readme-hero.svg" alt="AI Exchange Rate forecasting system hero banner" width="100%" />
+</p>
+
+<h1 align="center">AI Exchange Rate forecasting system</h1>
+
+<p align="center">
+  Full-stack USD/KRW analytics, factor monitoring, and recursive forecasting in one polished research dashboard.
+</p>
+
+<p align="center">
+  <code>FastAPI</code>
+  <code>PyTorch GRU</code>
+  <code>React</code>
+  <code>Vite</code>
+  <code>TypeScript</code>
+  <code>Recharts</code>
+</p>
+
+<p align="center">
+  <a href="#dashboard-preview">Dashboard Preview</a> •
+  <a href="#quick-start">Quick Start</a> •
+  <a href="#model-workflow">Model Workflow</a> •
+  <a href="#api-endpoints">API Endpoints</a>
+</p>
 
 AI Exchange Rate forecasting system is a full-stack USD/KRW analytics workspace for teams that want to inspect exchange-rate history, understand factor signals, retrain a forecasting model, and generate forward-looking scenarios from a modern browser dashboard.
 

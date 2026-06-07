@@ -1,0 +1,97 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">AI Exchange Rate forecasting system</title>
+  <desc id="heroDesc">A polished product hero showing USD/KRW analytics, factor monitoring, and recursive forecasting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="110" y1="40" x2="1450" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10263C"/>
+      <stop offset="0.45" stop-color="#173954"/>
+      <stop offset="1" stop-color="#0A1528"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="322" y1="173" x2="1298" y2="747" gradientUnits="userSpaceOnUse">
+      <stop stop-color="rgba(255,255,255,0.20)"/>
+      <stop offset="1" stop-color="rgba(255,255,255,0.06)"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="286" y1="582" x2="804" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CEBFF"/>
+      <stop offset="0.5" stop-color="#9DD6FF"/>
+      <stop offset="1" stop-color="#D8F6FF"/>
+    </linearGradient>
+    <linearGradient id="chartLine" x1="987" y1="438" x2="1366" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71F1C8"/>
+      <stop offset="1" stop-color="#78CFFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="rgba(196,228,255,0.08)" stroke-width="1"/>
+    </pattern>
+    <filter id="softShadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#05101D" flood-opacity="0.36"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+  <rect width="1600" height="900" rx="36" fill="url(#grid)"/>
+  <circle cx="1254" cy="136" r="202" fill="#7CEBFF" fill-opacity="0.09"/>
+  <circle cx="1288" cy="742" r="236" fill="#76C3FF" fill-opacity="0.10"/>
+  <circle cx="336" cy="156" r="168" fill="#6CE9C7" fill-opacity="0.08"/>
+
+  <g filter="url(#softShadow)">
+    <rect x="58" y="58" width="1484" height="784" rx="34" fill="rgba(255,255,255,0.05)" stroke="rgba(228,244,255,0.14)"/>
+  </g>
+
+  <text x="112" y="126" fill="#A2D9F7" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="8">CURRENCY INTELLIGENCE PLATFORM</text>
+  <text x="112" y="218" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">AI Exchange Rate</text>
+  <text x="112" y="298" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">forecasting system</text>
+  <text x="112" y="382" fill="#DDECF8" font-family="Arial, Helvetica, sans-serif" font-size="28">Monitor USD/KRW market behavior, surface factor signals,</text>
+  <text x="112" y="422" fill="#DDECF8" font-family="Arial, Helvetica, sans-serif" font-size="28">retrain the model on demand, and explore future scenarios</text>
+  <text x="112" y="462" fill="#DDECF8" font-family="Arial, Helvetica, sans-serif" font-size="28">from a single decision-ready dashboard.</text>
+
+  <g>
+    <rect x="112" y="520" width="184" height="52" rx="26" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.22)"/>
+    <text x="143" y="553" fill="#F9FDFF" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">FASTAPI</text>
+    <rect x="314" y="520" width="232" height="52" rx="26" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.22)"/>
+    <text x="346" y="553" fill="#F9FDFF" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">PYTORCH GRU</text>
+    <rect x="564" y="520" width="160" height="52" rx="26" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.22)"/>
+    <text x="603" y="553" fill="#F9FDFF" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">REACT</text>
+  </g>
+
+  <g>
+    <rect x="112" y="616" width="612" height="168" rx="28" fill="rgba(7,20,33,0.34)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="144" y="666" fill="#99D3F2" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5">PRODUCT SNAPSHOT</text>
+    <text x="144" y="724" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">1,461.06</text>
+    <text x="368" y="724" fill="#B7ECFF" font-family="Arial, Helvetica, sans-serif" font-size="24">USD/KRW latest close</text>
+    <rect x="144" y="748" width="518" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect x="144" y="748" width="386" height="12" rx="6" fill="url(#accent)"/>
+    <text x="144" y="798" fill="#D9EDF8" font-family="Arial, Helvetica, sans-serif" font-size="23">Model-ready history, factor distribution, and multi-day forecast workflow</text>
+  </g>
+
+  <g>
+    <rect x="854" y="118" width="634" height="662" rx="34" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.14)"/>
+    <rect x="886" y="150" width="570" height="122" rx="24" fill="rgba(9,18,31,0.32)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="922" y="194" fill="#9FD7F3" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">LATEST RATE</text>
+    <text x="922" y="246" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">1,461.06</text>
+    <text x="1196" y="246" fill="#7DE9C8" font-family="Arial, Helvetica, sans-serif" font-size="22">+7.21 day/day</text>
+
+    <rect x="886" y="294" width="570" height="230" rx="24" fill="rgba(9,18,31,0.32)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="922" y="338" fill="#9FD7F3" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">HISTORICAL MOVEMENT</text>
+    <path d="M930 470 C1000 455 1032 390 1090 402 C1148 414 1174 346 1222 360 C1270 374 1312 300 1366 316" stroke="url(#chartLine)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M930 470 C1000 455 1032 390 1090 402 C1148 414 1174 346 1222 360 C1270 374 1312 300 1366 316 L1366 474 L930 474 Z" fill="rgba(120,207,255,0.12)"/>
+    <line x1="930" y1="364" x2="1398" y2="364" stroke="rgba(255,255,255,0.08)"/>
+    <line x1="930" y1="420" x2="1398" y2="420" stroke="rgba(255,255,255,0.08)"/>
+    <line x1="930" y1="474" x2="1398" y2="474" stroke="rgba(255,255,255,0.08)"/>
+
+    <rect x="886" y="548" width="270" height="198" rx="24" fill="rgba(9,18,31,0.32)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="920" y="592" fill="#9FD7F3" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">FACTOR MAP</text>
+    <rect x="922" y="616" width="198" height="18" rx="9" fill="rgba(255,255,255,0.08)"/>
+    <rect x="922" y="616" width="150" height="18" rx="9" fill="#7CEBFF"/>
+    <rect x="922" y="652" width="198" height="18" rx="9" fill="rgba(255,255,255,0.08)"/>
+    <rect x="922" y="652" width="112" height="18" rx="9" fill="#7DE9C8"/>
+    <rect x="922" y="688" width="198" height="18" rx="9" fill="rgba(255,255,255,0.08)"/>
+    <rect x="922" y="688" width="173" height="18" rx="9" fill="#9CCAFF"/>
+
+    <rect x="1186" y="548" width="270" height="198" rx="24" fill="rgba(9,18,31,0.32)" stroke="rgba(255,255,255,0.10)"/>
+    <text x="1220" y="592" fill="#9FD7F3" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">FORECAST WINDOW</text>
+    <text x="1220" y="650" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">1,472.31</text>
+    <text x="1220" y="692" fill="#D9EDF8" font-family="Arial, Helvetica, sans-serif" font-size="22">Projected range average</text>
+    <text x="1220" y="726" fill="#7DE9C8" font-family="Arial, Helvetica, sans-serif" font-size="20">Confidence band included</text>
+  </g>
+</svg>
